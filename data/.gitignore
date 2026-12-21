@@ -1,5 +1,79 @@
-# Игнорируем все тяжёлые исходные файлы и подпапки в data/
-*
-!.gitignore
-!AGENTS.md
-!README.md
+# В data/ структура папок и лёгкие служебные файлы (README.md, metadata.yaml, .gitkeep и т.п.)
+# хранятся в git. Тяжёлые исходные файлы остаются только локально.
+
+# Документы и книги
+*.pdf
+*.PDF
+*.djvu
+*.DJVU
+*.epub
+*.mobi
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.odt
+*.ods
+*.rtf
+
+# Сканы и изображения
+*.jpg
+*.JPG
+*.jpeg
+*.JPEG
+*.png
+*.PNG
+*.tif
+*.TIF
+*.tiff
+*.TIFF
+*.jp2
+*.JP2
+*.bmp
+*.webp
+*.gif
+*.heic
+*.psd
+*.raw
+
+# Архивы и образы
+*.zip
+*.ZIP
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.xz
+*.zst
+*.iso
+*.dmg
+
+# Сырые веб-дампы, выгрузки и базы данных
+*.html
+*.htm
+*.mhtml
+*.warc
+*.warc.gz
+*.xml
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.bin
+
+# Аудио и видео
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
