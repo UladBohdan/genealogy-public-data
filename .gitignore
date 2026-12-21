@@ -1,3 +1,6 @@
+# Local-only staging queue for unsorted raw materials
+triage-queue/
+
 # macOS
 .DS_Store
 .AppleDouble
