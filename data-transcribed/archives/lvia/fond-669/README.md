@@ -7,8 +7,16 @@
 
 ## Файлы
 
+### Опись 1 — алфавитный указатель костёлов (`.docx` EAIS)
+
 - `LVIA_F669_ap1_Abeceline_rodykle.txt` — полный алфавитный указатель костёлов (из `LVIA_F669_ap1_Abeceline_rodykle.docx`)
 - `LVIA_F669_ap1_Abeceline_rodykle_1_A-J.txt` — часть 1 (A–J)
 - `LVIA_F669_ap1_Abeceline_rodykle_2_K-O.txt` — часть 2 (K–O)
 - `LVIA_F669_ap1_Abeceline_rodykle_3_P-S.txt` — часть 3 (P–S)
 - `LVIA_F669_ap1_Abeceline_rodykle_4_Š-Ž.txt` — часть 4 (Š–Ž)
+
+### Опись 3 — географический указатель (визуальное распознавание, 2026-12-22)
+
+| Файл | Карточка EAIS | Стр. PDF | Статей | Уверенность (`да` / `сомн` / `нет`) | Примечания |
+|---|---|---:|---:|---|---|
+| `LVIA_F669_ap3_geografine rodyklė.txt`, `LVIA_F669_ap3_geografine rodyklė.tsv` | [333359](https://eais.archyvai.lt/repo-ext/view/333359) | 42 | 1293 | 1273 / 20 / 0 | Машинописный географический указатель к оп. 3 (4436 дел). 9 колонок: `фонд`, `опись`, `топоним`, `запись`, `дела`, `стр_pdf`, `лист_указателя`, `уверенность`, `примечание`. |
