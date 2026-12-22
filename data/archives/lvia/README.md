@@ -10,7 +10,7 @@
 
 | Фонд | Название | Скачано файлов (локально) | Расшифровано |
 |---|---|---:|---|
-| [`fond-391`](fond-391/README.md) | Канцелярия Виленского губернского дворянского депутатского собрания (*Vilniaus gubernijos bajorų deputatų susirinkimo kanceliarija*) | 23 | [24 файл(ов)](../../../data-transcribed/archives/lvia/fond-391/) |
+| [`fond-391`](fond-391/README.md) | Канцелярия Виленского губернского дворянского депутатского собрания (*Vilniaus gubernijos bajorų deputatų susirinkimo kanceliarija*) | 23 | [28 файл(ов)](../../../data-transcribed/archives/lvia/fond-391/) |
 | [`fond-515`](fond-515/README.md) | Виленская губернская казённая палата (*Vilniaus gubernijos iždo rūmai*) | 7 | [14 файл(ов)](../../../data-transcribed/archives/lvia/fond-515/) |
 | [`fond-604`](fond-604/README.md) | Виленская римско-католическая духовная консистория (*Vilniaus Romos katalikų vyskupijos dvasinė konsistorija*) | 4 | [8 файл(ов)](../../../data-transcribed/archives/lvia/fond-604/) |
 | [`fond-605`](fond-605/README.md) | Виленская (Литовская) православная духовная консистория (*Lietuvos (Vilniaus) stačiatikių vyskupijos dvasinė konsistorija*) | 8 | [16 файл(ов)](../../../data-transcribed/archives/lvia/fond-605/) |
