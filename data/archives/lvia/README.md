@@ -12,7 +12,7 @@
 |---|---|---:|---|
 | [`fond-391`](fond-391/README.md) | Канцелярия Виленского губернского дворянского депутатского собрания (*Vilniaus gubernijos bajorų deputatų susirinkimo kanceliarija*) | 23 | [12 файл(ов)](../../../data-transcribed/archives/lvia/fond-391/) |
 | [`fond-515`](fond-515/README.md) | Виленская губернская казённая палата (*Vilniaus gubernijos iždo rūmai*) | 7 | [14 файл(ов)](../../../data-transcribed/archives/lvia/fond-515/) |
-| [`fond-604`](fond-604/README.md) | Виленская римско-католическая духовная консистория (*Vilniaus Romos katalikų vyskupijos dvasinė konsistorija*) | 4 | [6 файл(ов)](../../../data-transcribed/archives/lvia/fond-604/) |
+| [`fond-604`](fond-604/README.md) | Виленская римско-католическая духовная консистория (*Vilniaus Romos katalikų vyskupijos dvasinė konsistorija*) | 4 | [8 файл(ов)](../../../data-transcribed/archives/lvia/fond-604/) |
 | [`fond-605`](fond-605/README.md) | Виленская (Литовская) православная духовная консистория (*Lietuvos (Vilniaus) stačiatikių vyskupijos dvasinė konsistorija*) | 8 | [10 файл(ов)](../../../data-transcribed/archives/lvia/fond-605/) |
 | [`fond-634`](fond-634/README.md) | Литовская греко-униатская духовная консистория (*Lietuvos unitų vyskupijos dvasinė konsistorija*) | 4 | [8 файл(ов)](../../../data-transcribed/archives/lvia/fond-634/) |
 | [`fond-669`](fond-669/README.md) | Тельшевская (Жемайтская) римско-католическая духовная консистория (*Telšių (Žemaičių) Romos katalikų vyskupystės dvasinė konsistorija*) | 17 | [7 файл(ов)](../../../data-transcribed/archives/lvia/fond-669/) |
