@@ -4,7 +4,7 @@
 - **Фонд:** ф. 391 — *Vilniaus gubernijos bajorų deputatų susirinkimo kanceliarija*
 - **Первоисточник:** EAIS (https://eais.archyvai.lt/)
 - **Дата скачивания вложений:** 2026-12-21
-- **Локальных файлов в этой папке (вне git):** 23
+- **Локальных файлов описей в этой папке (вне git):** 23; сканы дел — в разделе ниже
 
 ## Описи фонда (по данным EAIS)
 
@@ -23,3 +23,11 @@
 | 391/9 | [299215](https://eais.archyvai.lt/repo-ext/view/299215) | 1615--1913 m. | 2946 | Veiklos bylų apyrašas. Vilniaus gubernijos bajorų deputatų susirinkimo protokolai. Bajorų genealoginiai dokumentai. Duomenys apie bajorų deputatų pareigų atlikimą, herbo mokesčius, pa | ✔ `LVIA_F391_ap9.pdf` (60 МБ)<br>✔ `LVIA_F391_ap9_vardinė rodyklė.pdf` (22 МБ) |
 | 391/10 | [299403](https://eais.archyvai.lt/repo-ext/view/299403) | 1804--1869 m. | 444 | Genealoginių dokumentų apyrašas. Bajorų genealoginiai dokumentai | ✔ `LVIA_F391_ap10.pdf` (10 МБ) |
 | 391/11 | [299235](https://eais.archyvai.lt/repo-ext/view/299235) | 1783--1914 m. | 268 | Genealoginių dokumentų apyrašas. Bajorų genealoginiai dokumentai | ✔ `LVIA_F391_ap11.pdf` (6 МБ) |
+
+## Сканы дел
+
+| Шифр | Папка | Годы | Название | Сканов (локально) | Расшифровка |
+|---|---|---|---|---:|---|
+| 391/4/1063 | [`opis-4/delo-1063`](opis-4/delo-1063/README.md) | 1804–1859 | Родословные документы дворян Гринцевичей | 146 из 152 | нет |
+| 391/6/4 | [`opis-6/delo-4`](opis-6/delo-4/README.md) | 1795 | Семейные списки дворян Новогрудского уезда | 298 | нет |
+| 391/6/665 | [`opis-6/delo-665`](opis-6/delo-665/README.md) | 1835 | Семейные списки дворян Новогрудского уезда | 208 | нет |
