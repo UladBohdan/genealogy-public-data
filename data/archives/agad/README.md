@@ -10,4 +10,4 @@
 
 | Фонд | Название | Разделы / дела | Сканов (локально) | Расшифровано |
 |---|---|---|---:|---|
-| [`fond-354`](fond-354/README.md) | Варшавский архив Радзивиллов (*Archiwum Warszawskie Radziwiłłów*, AR, шифр `1/354`) | Дział XXV (`dzial-25`): `3445/1` – `3453 a` (12 ед. хр.) | 128 | [2 ед. хр.](../../../data-transcribed/archives/agad/fond-354/) |
+| [`fond-354`](fond-354/README.md) | Варшавский архив Радзивиллов (*Archiwum Warszawskie Radziwiłłów*, AR, шифр `1/354`) | Дział XXV (`dzial-25`): `3445/1` – `3453 a` (12 ед. хр.) | 128 | [12 ед. хр.](../../../data-transcribed/archives/agad/fond-354/) |
